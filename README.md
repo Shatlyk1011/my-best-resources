@@ -98,6 +98,7 @@ Check out my [YouTube video](https://youtu.be/nmrzwQNWyZc) where I showcase the 
 | [Wappalyzer](http://wappalyzer.com/)                                | A site to view technologies used on other websites (Web Scraping).                              |
 | [Squoosh](https://squoosh.app/)                                     | An image compression service from Google Chrome Labs.                                           |
 | [CSS to Tailwind](https://transform.tools/css-to-tailwind)          | Convert your CSS code into Tailwind in seconds (works both side)                                |
+| [BestJSON](https://bestjson.com/) | Free browser-local JSON formatting, validation and syntax-repair previews; no account required. |
 | [Is Agent Ready?](https://isitagentready.com/)                      | Scan your website to see how ready it is for AI agents (by Cloudflare)                          |
 
 
