@@ -69,7 +69,8 @@ Check out my [YouTube video](https://youtu.be/nmrzwQNWyZc) where I showcase the 
 | [Lummi AI](https://www.lummi.ai/)                                   | AI-generated images and illustrations.                                  |
 | [Unsplash](https://unsplash.com/)                                   | Professional photos.                                                    |
 | [Pexels](https://www.pexels.com/)                                   | Free stock photos shared by professionals.                              |
-| [theSVG](https://thesvg.org/)                                       | Colored Icons of popular brands                                         |
+| [theSVG](https://thesvg.org/)                                       | Colored Icons of popular brands |
+| [DesignSttock](https://designsttock.com) | Free wallpapers, stock images and vector icon sets for commercial use, no attribution required.                                         |
 
 
 ### **Don’t forget to compress images using [Squoosh](https://squoosh.app/) or similar services to optimize image size.**
