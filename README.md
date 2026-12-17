@@ -80,6 +80,7 @@ Check out my [YouTube video](https://youtu.be/nmrzwQNWyZc) where I showcase the 
 | ------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------- |
 | [Animos App](https://animos.app)                                    | Export Animated video fragments with ready to use templates.                                    |
 | [Jitter Video](https://jitter.video/)                               | Ready-made video templates that can be customized and integrated into web applications.         |
+| [SpokesX Video Tools](https://www.spokesx.com/tools)                | 9 free browser tools for 9:16 safe zones, WebVTT/SRT caption pacing, and video storyboards.     |
 
 
 ## Artificial Intelligence for Various Use Cases
