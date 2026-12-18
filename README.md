@@ -70,6 +70,7 @@ Check out my [YouTube video](https://youtu.be/nmrzwQNWyZc) where I showcase the 
 | [Unsplash](https://unsplash.com/)                                   | Professional photos.                                                    |
 | [Pexels](https://www.pexels.com/)                                   | Free stock photos shared by professionals.                              |
 | [theSVG](https://thesvg.org/)                                       | Colored Icons of popular brands                                         |
+| [Gelatin UI Icons](https://gelatinui.com/icons)                     | Animated SVG icons for React with previews, free and Pro options.       |
 
 
 ### **Don’t forget to compress images using [Squoosh](https://squoosh.app/) or similar services to optimize image size.**
