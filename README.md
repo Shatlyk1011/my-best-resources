@@ -78,6 +78,7 @@ Check out my [YouTube video](https://youtu.be/nmrzwQNWyZc) where I showcase the 
 
 | Source Link &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; | Description                                                                                     |
 | ------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------- |
+| [AhaReel](https://ahareel.com/?utm_source=github.com)               | AI videos generation for Instagram, YouTube & TikTok (200 free tokens for sign in)              |
 | [Animos App](https://animos.app)                                    | Export Animated video fragments with ready to use templates.                                    |
 | [Jitter Video](https://jitter.video/)                               | Ready-made video templates that can be customized and integrated into web applications.         |
 
